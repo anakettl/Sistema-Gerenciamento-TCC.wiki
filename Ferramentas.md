@@ -1,0 +1,1 @@
+# Lista das Ferramentas utilizadas no projeto:

@@ -1,1 +1,4 @@
 # Como rodar o projeto:
+
+## **Instalando**
+Para rodar o Programa de Gerenciamento de TCC, você vai precisar instalar o <a href="https://netbeans.org/downloads/8.1/" rel="nofollow">NetBeans</a> na sua máquina, juntamente com o <a href="https://maven.apache.org/download.cgi" rel="nofollow">Maven</a>.

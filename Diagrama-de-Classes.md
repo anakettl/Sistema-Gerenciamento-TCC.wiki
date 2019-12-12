@@ -1,1 +1,1 @@
-# Diagrama de Classes:
+![Diagrama de Classe](https://github.com/anakettl/Sistema-Gerenciamento-TCC/blob/master/trabalho%20-%20Diagrama%20de%20Classe.png)# Diagrama de Classes:

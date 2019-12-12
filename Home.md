@@ -16,7 +16,7 @@ de um ambiente para avaliação de um trabalho de conclusão de curso.
 
 ## Ferramentas utilizadas:
 
-<a href="https://spring.io/projects/spring-boot" rel="nofollow">SpringBoot</a>
+<a href="https://spring.io/projects/spring-boot"  target="_blank" rel="nofollow">SpringBoot</a>
 
 ### Links de estudo:
 http://www.devfuria.com.br/sql/mysql-crud/
